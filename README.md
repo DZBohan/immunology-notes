@@ -76,6 +76,7 @@ A workable order:
 
 - [Innate Immunity, COVID-19, and Antitumor Responses](homework/innate-immunity-covid19-antitumor.md) — assignment requirements and Bohan's answers.
 - [Immune Tolerance Mechanisms](homework/immune-tolerance-mechanisms.md) — four questions and submission requirements; [Chinese HTML summary](homework/immune-tolerance-mechanisms.zh.html).
+- [In Vivo CAR T Cell Generation to Treat Cancer and Autoimmune Disease](homework/in-vivo-car-t-tlnp.md) — BIOSCI 625 paper evaluation: requirements and a draft answer awaiting review.
 
 Homework update conventions are recorded in [the project log](logs/2026-09-17.md).
 
